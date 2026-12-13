@@ -41,3 +41,6 @@ See [SKILL.md](SKILL.md) for the full workflows and [approved-slide-slicing.md](
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+Typography reconstruction now includes installed-font matching and post-export rendering checks. See the [workflow](references/typography.md).
