@@ -54,3 +54,5 @@ MIT，详见 [LICENSE](LICENSE)。
 ## 整页视觉阶段检查
 
 新PPT先分析参考，再生成本项目每页完整视觉稿，再匹配字体、拆层与原生重组。概念配图不算整页稿，免确认不等于免出稿。执行说明见 [整页工作流](../contest-ppt-generator/references/full-slide-workflow.md)。配套安装须保留完整 scripts 和 references 目录。
+
+本轮清理了整页与素材阶段混用的默认风格要求。比赛风格依据当前参考，独立素材才按需透明或禁字；历史OCR参数不作新项目默认。检查脚本通过不代表视觉质量通过。
